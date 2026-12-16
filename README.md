@@ -12,6 +12,12 @@ Built for the Gnome Tavern Hackathon (Gno.land × DoraHacks).
 **Live on the Onyx testnet:**
 https://onyx.testnets.gno.land/r/g16s34ztfp3lxeyj95zh6jugsf9vnllmsh2njc76/tavernquestboard
 
+Deployed at block height 1896601, deploy tx
+`E/O/k5FcDiCGU7jraZH2ZSYTQpEYpAcvc4vzys81sbM=`. The live board is seeded with
+all three settlement states: quest #1 open (0.5 GNOT escrowed), quest #3 paid
+to its hunter (release tx `q0Q99JOJ6LcTj8BXVUo3FXLkIbRMJS1teZ0vMvEDBpk=`),
+quest #2 refunded on expiry (tx `bJE4Q7U1Wy4VHYTjyDxYWw+16VVx8mVzLHIJjPhiFGo=`).
+
 ## The problem
 
 Bounties and micro-tasks run on trust: a poster promises payment, a hunter does
